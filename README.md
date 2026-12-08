@@ -1,4 +1,4 @@
-# Invoice Extractor Agent (Simpo.ai Option 3)
+# Invoice Extractor Agent (Simpo.ai)
 
 **Proficon Labs | Campus Hiring 2026 — Forward Deployed Engineering Assignment**
 
