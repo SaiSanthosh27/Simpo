@@ -1,0 +1,31 @@
+# Compiled binaries & build outputs
+backend/target/
+frontend/dist/
+frontend/node_modules/
+
+# Environment & secrets
+.env
+*.local
+
+# Uploaded runtime files & local H2 data
+uploads/
+backend/uploads/
+backend/data/
+
+# Logs & temporary files
+*.log
+*.tmp
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Local downloaded tools (if any)
+.tools/
